@@ -1,0 +1,29 @@
+{
+  "scenarioId": "a11y-smoke-spec-a11y-smoke-keyboard-obsluguje-global-toggles-i-formularz-logowania",
+  "specPath": "e2e/a11y-smoke.spec.ts",
+  "testTitle": "A11y smoke: keyboard obsluguje global toggles i formularz logowania",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Mixed",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"A11y smoke: keyboard obsluguje global toggles i formularz logowania\"."
+    }
+  ],
+  "notes": ""
+}
+

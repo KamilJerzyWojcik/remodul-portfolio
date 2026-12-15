@@ -1,0 +1,29 @@
+{
+  "scenarioId": "contracts-spec-blokada-utworzenia-drugiego-kontraktu-demontaz-dla-tego-partnerstwa",
+  "specPath": "e2e/contracts.spec.ts",
+  "testTitle": "Blokada utworzenia drugiego kontraktu \"Demontaż\" dla tego partnerstwa",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Mixed",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Blokada utworzenia drugiego kontraktu \"Demontaż\" dla tego partnerstwa\"."
+    }
+  ],
+  "notes": ""
+}
+

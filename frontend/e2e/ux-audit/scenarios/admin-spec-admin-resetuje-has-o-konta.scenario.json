@@ -1,0 +1,29 @@
+{
+  "scenarioId": "admin-spec-admin-resetuje-has-o-konta",
+  "specPath": "e2e/admin.spec.ts",
+  "testTitle": "Admin resetuje hasło konta",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Admin",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Admin resetuje hasło konta\"."
+    }
+  ],
+  "notes": ""
+}
+

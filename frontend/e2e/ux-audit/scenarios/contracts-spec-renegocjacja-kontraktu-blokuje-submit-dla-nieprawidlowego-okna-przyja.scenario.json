@@ -1,0 +1,29 @@
+{
+  "scenarioId": "contracts-spec-renegocjacja-kontraktu-blokuje-submit-dla-nieprawidlowego-okna-przyja",
+  "specPath": "e2e/contracts.spec.ts",
+  "testTitle": "Renegocjacja kontraktu blokuje submit dla nieprawidlowego okna przyjazdu",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Mixed",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Renegocjacja kontraktu blokuje submit dla nieprawidlowego okna przyjazdu\"."
+    }
+  ],
+  "notes": ""
+}
+

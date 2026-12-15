@@ -1,0 +1,29 @@
+{
+  "scenarioId": "orders-v2-subcontractor-flow-spec-podwykonawca-uzupelnia-obsade-i-zatwierdza-komplet",
+  "specPath": "e2e/orders-v2-subcontractor-flow.spec.ts",
+  "testTitle": "Podwykonawca: uzupelnia obsade i zatwierdza komplet",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Contractor",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Podwykonawca: uzupelnia obsade i zatwierdza komplet\"."
+    }
+  ],
+  "notes": ""
+}
+

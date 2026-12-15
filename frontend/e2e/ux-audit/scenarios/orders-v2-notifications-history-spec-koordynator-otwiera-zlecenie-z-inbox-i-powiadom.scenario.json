@@ -1,0 +1,29 @@
+{
+  "scenarioId": "orders-v2-notifications-history-spec-koordynator-otwiera-zlecenie-z-inbox-i-powiadom",
+  "specPath": "e2e/orders-v2-notifications-history.spec.ts",
+  "testTitle": "Koordynator: otwiera zlecenie z inbox i powiadomienie jest oznaczone jako przeczytane",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Mixed",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Koordynator: otwiera zlecenie z inbox i powiadomienie jest oznaczone jako przeczytane\"."
+    }
+  ],
+  "notes": ""
+}
+

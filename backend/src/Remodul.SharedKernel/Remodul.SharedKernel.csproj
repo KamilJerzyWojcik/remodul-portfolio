@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!-- Needed only by the shared HTTP surface resolver (Web/BrowserSessionSurface). SharedKernel stays
+       free of business-module and EF Core dependencies; ASP.NET Core abstractions are framework, not
+       infrastructure, and are enforced as such by the architecture tests. -->
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+</Project>

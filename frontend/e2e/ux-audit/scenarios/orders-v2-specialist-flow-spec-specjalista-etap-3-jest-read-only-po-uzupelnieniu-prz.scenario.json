@@ -1,0 +1,29 @@
+{
+  "scenarioId": "orders-v2-specialist-flow-spec-specjalista-etap-3-jest-read-only-po-uzupelnieniu-prz",
+  "specPath": "e2e/orders-v2-specialist-flow.spec.ts",
+  "testTitle": "Specjalista: etap 3 jest read-only po uzupelnieniu przez Koordynatora",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Mixed",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Specjalista: etap 3 jest read-only po uzupelnieniu przez Koordynatora\"."
+    }
+  ],
+  "notes": ""
+}
+

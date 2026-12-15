@@ -1,0 +1,31 @@
+{
+  "scenarioId": "orders-v2-specialist-flow-spec-specjalista-tryb-wyjatku-wymaga-uzasadnienia-dla-term",
+  "specPath": "e2e/orders-v2-specialist-flow.spec.ts",
+  "testTitle": "Specjalista: dla terminu < 7 dni pokazuje baner akceptacji i zapisuje bez uzasadnienia",
+  "testTitleAliases": [
+    "Specjalista: tryb wyjatku wymaga uzasadnienia dla terminu < 7 dni"
+  ],
+  "enabled": true,
+  "context": {
+    "role": "Mixed",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Specjalista: dla terminu < 7 dni pokazuje baner akceptacji i zapisuje bez uzasadnienia\"."
+    }
+  ],
+  "notes": ""
+}
+

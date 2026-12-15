@@ -1,0 +1,328 @@
+@custom-variant dark (&:where(.dark, .dark *));
+@source "../src";
+@import "@remodul/design-tokens/variables.css";
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-canvas text-ink antialiased;
+    font-family: var(--font-sans);
+    background-image:
+      radial-gradient(circle at 18% 12%, var(--gradient-primary-soft), transparent 38%),
+      radial-gradient(circle at 88% 94%, var(--gradient-accent-soft), transparent 32%);
+  }
+
+  a {
+    @apply text-primary hover:opacity-90;
+  }
+
+  input:autofill,
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-internal-autofill-selected,
+  textarea:autofill,
+  textarea:-webkit-autofill,
+  textarea:-webkit-autofill:hover,
+  textarea:-webkit-autofill:focus,
+  textarea:-internal-autofill-selected,
+  select:autofill,
+  select:-webkit-autofill,
+  select:-webkit-autofill:hover,
+  select:-webkit-autofill:focus,
+  select:-internal-autofill-selected {
+    -webkit-text-fill-color: var(--color-ink) !important;
+    color: var(--color-ink) !important;
+    caret-color: var(--color-ink) !important;
+    -webkit-box-shadow: 0 0 0 1000px var(--color-surface) inset !important;
+    box-shadow: 0 0 0 1000px var(--color-surface) inset !important;
+    background-color: var(--color-surface) !important;
+    transition: background-color 99999s ease-out 0s !important;
+  }
+
+  input:-moz-autofill,
+  textarea:-moz-autofill,
+  select:-moz-autofill {
+    color: var(--color-ink) !important;
+    box-shadow: 0 0 0 1000px var(--color-surface) inset !important;
+    background-color: var(--color-surface) !important;
+  }
+}
+
+@layer components {
+  .tone-success {
+    --tone-bg: var(--color-tone-success-surface);
+    --tone-border: var(--color-tone-success-border);
+    --tone-text: var(--color-tone-success-ink);
+  }
+
+  .tone-warning {
+    --tone-bg: var(--color-tone-warning-surface);
+    --tone-border: var(--color-tone-warning-border);
+    --tone-text: var(--color-tone-warning-ink);
+  }
+
+  .tone-danger {
+    --tone-bg: var(--color-tone-danger-surface);
+    --tone-border: var(--color-tone-danger-border);
+    --tone-text: var(--color-tone-danger-ink);
+  }
+
+  .tone-info {
+    --tone-bg: var(--color-tone-info-surface);
+    --tone-border: var(--color-tone-info-border);
+    --tone-text: var(--color-tone-info-ink);
+  }
+
+  .tone-muted {
+    --tone-bg: var(--color-muted-surface);
+    --tone-border: var(--color-muted-border);
+    --tone-text: var(--color-muted-ink);
+  }
+
+  .tone-brand {
+    --tone-bg: var(--color-brand-surface);
+    --tone-border: var(--color-brand-border);
+    --tone-text: var(--color-brand-ink);
+  }
+
+  .tone-accent {
+    --tone-bg: var(--color-accent-surface);
+    --tone-border: var(--color-accent-border);
+    --tone-text: var(--color-accent-ink);
+  }
+
+  .tone-badge,
+  .tone-card,
+  .tone-alert {
+    background-color: var(--tone-bg);
+    border-color: var(--tone-border);
+    color: var(--tone-text);
+  }
+
+  .ui-focus-ring:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  .ui-focus-ring-soft:focus-visible {
+    box-shadow: 0 0 0 2px var(--field-focus-ring);
+  }
+
+  .ui-form-control {
+    @apply w-full rounded-control border bg-surface px-3 py-2.5 text-sm text-ink outline-none ring-0 transition;
+  }
+
+  @media (pointer: coarse) {
+    .ui-form-control {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+  }
+
+  .ui-field-focus:focus {
+    border-color: var(--field-focus-border);
+    box-shadow: 0 0 0 2px var(--field-focus-ring);
+  }
+
+  .ui-number-input {
+    appearance: textfield;
+    -moz-appearance: textfield;
+  }
+
+  .ui-number-input::-webkit-outer-spin-button,
+  .ui-number-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    appearance: none;
+    margin: 0;
+  }
+
+  .ui-field-error {
+    border-color: var(--field-error);
+  }
+
+  .ui-text-danger {
+    color: var(--upload-error);
+  }
+
+  .ui-upload-error {
+    border-color: var(--upload-error);
+    box-shadow: 0 0 0 1px var(--upload-error-ring);
+  }
+
+  .ui-checkbox-hover:hover {
+    border-color: var(--checkbox-hover);
+  }
+
+  .ui-checkbox-accent {
+    accent-color: var(--checkbox-accent);
+    color: var(--checkbox-accent);
+  }
+
+  .ui-checkbox-focus:focus {
+    box-shadow: 0 0 0 2px var(--checkbox-focus-ring);
+  }
+}
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .styled-scrollbar {
+    scrollbar-color: var(--color-muted-border) transparent;
+    scrollbar-width: thin;
+  }
+
+  .styled-scrollbar::-webkit-scrollbar {
+    height: 0.625rem;
+    width: 0.625rem;
+  }
+
+  .styled-scrollbar::-webkit-scrollbar-track,
+  .styled-scrollbar::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  .styled-scrollbar::-webkit-scrollbar-thumb {
+    background-clip: content-box;
+    background-color: var(--color-muted-border);
+    border: 2px solid transparent;
+    border-radius: 9999px;
+  }
+
+  .styled-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-muted);
+  }
+
+  .touch-target-44 {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .touch-target-48 {
+    min-height: 48px;
+    min-width: 48px;
+  }
+
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top, 0);
+  }
+
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+
+  .safe-area-inset-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+}
+
+.mobile-header {
+  padding-top: env(safe-area-inset-top, 0);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes slideInFromTop {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes slideInFromBottom {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes slideInFromLeft {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideInFromRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideOutToTop {
+  from { transform: translateY(0); }
+  to { transform: translateY(-100%); }
+}
+
+@keyframes slideOutToBottom {
+  from { transform: translateY(0); }
+  to { transform: translateY(100%); }
+}
+
+@keyframes slideOutToLeft {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
+
+@keyframes slideOutToRight {
+  from { transform: translateX(0); }
+  to { transform: translateX(100%); }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes zoomOut {
+  from { transform: scale(1); opacity: 1; }
+  to { transform: scale(0.95); opacity: 0; }
+}
+
+.animate-in {
+  animation-duration: 200ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
+}
+
+.animate-out {
+  animation-duration: 150ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
+}
+
+.fade-in-0 { animation-name: fadeIn; }
+.fade-out-0 { animation-name: fadeOut; }
+.fade-out-80 { animation-name: fadeOut; opacity: 0.8; }
+
+.slide-in-from-top { animation-name: slideInFromTop; }
+.slide-in-from-top-full { animation-name: slideInFromTop; }
+.slide-in-from-bottom { animation-name: slideInFromBottom; }
+.slide-in-from-bottom-full { animation-name: slideInFromBottom; }
+.slide-in-from-left { animation-name: slideInFromLeft; }
+.slide-in-from-left-1\/2 { animation-name: slideInFromLeft; transform-origin: left; }
+.slide-in-from-right { animation-name: slideInFromRight; }
+.slide-in-from-top-\[48\%\] { animation-name: slideInFromTop; }
+
+.slide-out-to-top { animation-name: slideOutToTop; }
+.slide-out-to-bottom { animation-name: slideOutToBottom; }
+.slide-out-to-left { animation-name: slideOutToLeft; }
+.slide-out-to-left-1\/2 { animation-name: slideOutToLeft; transform-origin: left; }
+.slide-out-to-right { animation-name: slideOutToRight; }
+.slide-out-to-right-full { animation-name: slideOutToRight; }
+.slide-out-to-top-\[48\%\] { animation-name: slideOutToTop; }
+
+.zoom-in-95 { animation-name: zoomIn; }
+.zoom-out-95 { animation-name: zoomOut; }

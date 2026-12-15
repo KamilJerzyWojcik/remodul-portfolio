@@ -1,0 +1,29 @@
+{
+  "scenarioId": "auth-spec-wykonawca-loguje-sie-do-dashboardu-wykonawcy",
+  "specPath": "e2e/auth.spec.ts",
+  "testTitle": "Wykonawca loguje się do dashboardu Wykonawcy",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Contractor",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Wykonawca loguje się do dashboardu Wykonawcy\"."
+    }
+  ],
+  "notes": ""
+}
+

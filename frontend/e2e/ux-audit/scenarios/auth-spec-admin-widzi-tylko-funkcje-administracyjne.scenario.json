@@ -1,0 +1,29 @@
+{
+  "scenarioId": "auth-spec-admin-widzi-tylko-funkcje-administracyjne",
+  "specPath": "e2e/auth.spec.ts",
+  "testTitle": "Admin widzi tylko funkcje administracyjne",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Admin",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Admin widzi tylko funkcje administracyjne\"."
+    }
+  ],
+  "notes": ""
+}
+

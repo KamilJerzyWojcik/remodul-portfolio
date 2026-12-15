@@ -1,0 +1,30 @@
+namespace Remodul.Orders.Domain.Workflow;
+
+public enum ForemanHistoryEventKind
+{
+    BeforeStarted,
+    BeforeSubmitted,
+    BeforePartnerDecided,
+    DuringObjectUpserted,
+    DuringObjectCancelled,
+    DuringObjectCancellationRestored,
+    DuringObjectDeleted,
+    DuringShotUpserted,
+    DuringCompleted,
+    DuringCroGasSaved,
+    DuringCroGasCleared,
+    AfterSubmitted,
+    AfterPartnerDecided,
+    AfterFinalized,
+    MediaInitRequested,
+    MediaContentUploaded,
+    MediaCompleted,
+    MediaReplacementCompleted,
+    MediaArchived,
+    MediaTagsUpdated,
+    IssueTowarReported,
+    IssueScopeReported,
+    IssueScopeDecided,
+    AdditionalNoteAdded,
+    MobileSyncMutationApplied,
+}

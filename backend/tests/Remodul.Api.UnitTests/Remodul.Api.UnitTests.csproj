@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="9.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="TngTech.ArchUnitNET" Version="0.11.0" />
+    <PackageReference Include="TngTech.ArchUnitNET.xUnit" Version="0.11.0" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Remodul.SharedKernel\Remodul.SharedKernel.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Iam.Domain\Remodul.Iam.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Iam.Application\Remodul.Iam.Application.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Iam.Infrastructure\Remodul.Iam.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Iam.Api\Remodul.Iam.Api.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Collaboration.Domain\Remodul.Collaboration.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Collaboration.Application\Remodul.Collaboration.Application.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Collaboration.Infrastructure\Remodul.Collaboration.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Collaboration.Api\Remodul.Collaboration.Api.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Directories.Domain\Remodul.Directories.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Directories.Application\Remodul.Directories.Application.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Directories.Infrastructure\Remodul.Directories.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Directories.Api\Remodul.Directories.Api.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Notifications.Domain\Remodul.Notifications.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Notifications.Application\Remodul.Notifications.Application.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Notifications.Infrastructure\Remodul.Notifications.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Notifications.Api\Remodul.Notifications.Api.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Orders.Domain\Remodul.Orders.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Orders.Application\Remodul.Orders.Application.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Orders.Infrastructure\Remodul.Orders.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Orders.Api\Remodul.Orders.Api.csproj" />
+    <ProjectReference Include="..\..\src\Remodul.Api\Remodul.Api.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,16 @@
+.vs
+.idea
+.vscode
+**/bin
+**/obj
+**/artifacts
+logs
+**/logs
+test-results
+**/test-results
+TestResults
+**/TestResults
+coverage
+**/coverage
+*.user
+*.suo

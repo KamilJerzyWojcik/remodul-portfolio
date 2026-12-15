@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="9.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Remodul.Collaboration.Application\Remodul.Collaboration.Application.csproj" />
+    <ProjectReference Include="..\Remodul.Iam.Application\Remodul.Iam.Application.csproj" />
+    <ProjectReference Include="..\Remodul.Directories.Application\Remodul.Directories.Application.csproj" />
+  </ItemGroup>
+
+</Project>

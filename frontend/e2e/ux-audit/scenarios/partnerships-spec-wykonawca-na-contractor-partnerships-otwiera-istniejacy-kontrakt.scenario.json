@@ -1,0 +1,29 @@
+{
+  "scenarioId": "partnerships-spec-wykonawca-na-contractor-partnerships-otwiera-istniejacy-kontrakt",
+  "specPath": "e2e/partnerships.spec.ts",
+  "testTitle": "Wykonawca na /contractor/partnerships otwiera istniejący kontrakt",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Contractor",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Wykonawca na /contractor/partnerships otwiera istniejący kontrakt\"."
+    }
+  ],
+  "notes": ""
+}
+

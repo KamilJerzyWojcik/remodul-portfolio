@@ -1,0 +1,32 @@
+{
+  "shards": [
+    {
+      "name": "shard-1",
+      "specs": [
+        "e2e/orders-v2-coordinator-flow.spec.ts",
+        "e2e/orders-v2-dashboard-shell.spec.ts",
+        "e2e/a11y-smoke.spec.ts",
+        "e2e/partnerships.spec.ts"
+      ]
+    },
+    {
+      "name": "shard-2",
+      "specs": [
+        "e2e/orders-v2-specialist-flow.spec.ts",
+        "e2e/orders-v2-subcontractor-flow.spec.ts",
+        "e2e/orders-v2-notifications-history.spec.ts",
+        "e2e/demo/DemoOrder.spec.ts"
+      ]
+    },
+    {
+      "name": "shard-3",
+      "specs": [
+        "e2e/orders-v2-tenant-personnel-flow.spec.ts",
+        "e2e/orders-v2-cutover.spec.ts",
+        "e2e/auth.spec.ts",
+        "e2e/contracts.spec.ts",
+        "e2e/admin.spec.ts"
+      ]
+    }
+  ]
+}

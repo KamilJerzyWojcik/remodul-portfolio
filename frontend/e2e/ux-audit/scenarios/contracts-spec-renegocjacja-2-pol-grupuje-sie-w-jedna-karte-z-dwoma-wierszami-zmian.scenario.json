@@ -1,0 +1,29 @@
+{
+  "scenarioId": "contracts-spec-renegocjacja-2-pol-grupuje-sie-w-jedna-karte-z-dwoma-wierszami-zmian",
+  "specPath": "e2e/contracts.spec.ts",
+  "testTitle": "Renegocjacja 2 pol grupuje sie w jedna karte z dwoma wierszami zmian",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Mixed",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Renegocjacja 2 pol grupuje sie w jedna karte z dwoma wierszami zmian\"."
+    }
+  ],
+  "notes": ""
+}
+

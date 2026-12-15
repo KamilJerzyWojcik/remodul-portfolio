@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "@remodul/ui-web/styles.css";
+
+@import "@fontsource/lato/latin-400.css";
+@import "@fontsource/lato/latin-700.css";
+@import "@fontsource/lato/latin-400-italic.css";
+@import "@fontsource/lato/latin-ext-400.css";
+@import "@fontsource/lato/latin-ext-700.css";
+@import "@fontsource/lato/latin-ext-400-italic.css";

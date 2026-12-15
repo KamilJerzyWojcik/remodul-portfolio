@@ -1,0 +1,58 @@
+# Build output / dependencies
+/backend/src/**/bin
+/backend/src/**/obj
+/backend/tests/**/bin
+/backend/tests/**/obj
+node_modules/
+frontend/node_modules/
+mobile/node_modules/
+packages/*/dist/
+pwa/.vite
+pwa/dist
+
+# Tooling caches / local CLIs
+.firebase/
+.agents/
+.codex/
+.dotnet-cli/
+.playwright-cli/
+.playwright-mcp/
+
+# Secrets
+secrets/*
+!secrets/*.example
+secrets.local.ps1
+
+# Logs / test output
+logs/
+mobile/.logs
+mobile/test-results
+test-results
+artifacts
+output
+browser-test-results/
+
+# Local scratch / fixtures
+poprawki_mobile_24_02_2026.md
+tmp-tests.txt
+tmp/manual-flow-fixtures/
+
+# Local credentials and infrastructure state
+.env
+.env.*
+!.env.example
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform/
+*.tfplan
+*.pem
+*.p12
+*.pfx
+*.key
+*service-account*.json
+application_default_credentials.json
+cloud-infrastructure/gvp-key.md
+seed-users.csv
+.tmp-coord.txt

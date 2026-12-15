@@ -1,0 +1,29 @@
+{
+  "scenarioId": "auth-spec-klient-loguje-sie-do-dashboardu-klienta",
+  "specPath": "e2e/auth.spec.ts",
+  "testTitle": "Klient loguje się do dashboardu Klienta",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Client",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Klient loguje się do dashboardu Klienta\"."
+    }
+  ],
+  "notes": ""
+}
+

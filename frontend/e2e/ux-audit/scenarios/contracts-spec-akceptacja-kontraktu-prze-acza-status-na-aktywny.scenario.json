@@ -1,0 +1,29 @@
+{
+  "scenarioId": "contracts-spec-akceptacja-kontraktu-prze-acza-status-na-aktywny",
+  "specPath": "e2e/contracts.spec.ts",
+  "testTitle": "Akceptacja kontraktu przełącza status na \"Aktywny\"",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Mixed",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Akceptacja kontraktu przełącza status na \"Aktywny\"\"."
+    }
+  ],
+  "notes": ""
+}
+

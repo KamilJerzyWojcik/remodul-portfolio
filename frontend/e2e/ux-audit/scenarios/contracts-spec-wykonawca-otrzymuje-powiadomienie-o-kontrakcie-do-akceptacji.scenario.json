@@ -1,0 +1,29 @@
+{
+  "scenarioId": "contracts-spec-wykonawca-otrzymuje-powiadomienie-o-kontrakcie-do-akceptacji",
+  "specPath": "e2e/contracts.spec.ts",
+  "testTitle": "Wykonawca otrzymuje powiadomienie o kontrakcie do akceptacji",
+  "testTitleAliases": [],
+  "enabled": true,
+  "context": {
+    "role": "Contractor",
+    "theme": [
+      "light"
+    ],
+    "language": [
+      "pl"
+    ],
+    "viewport": [
+      "desktop"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ui_layout_consistency",
+      "rule": "Widok jest czytelny i wspiera cel scenariusza",
+      "severity": "minor",
+      "what_to_verify": "Zweryfikuj hierarchie tresci, priorytet CTA i brak kolizji UI dla scenariusza \"Wykonawca otrzymuje powiadomienie o kontrakcie do akceptacji\"."
+    }
+  ],
+  "notes": ""
+}
+

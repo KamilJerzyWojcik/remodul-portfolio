@@ -1,0 +1,298 @@
+@import "tailwindcss";
+@import "@remodul/ui-web/styles.css";
+
+@import "@fontsource/lato/latin-400.css";
+@import "@fontsource/lato/latin-700.css";
+@import "@fontsource/lato/latin-400-italic.css";
+@import "@fontsource/lato/latin-ext-400.css";
+@import "@fontsource/lato/latin-ext-700.css";
+@import "@fontsource/lato/latin-ext-400-italic.css";
+
+@layer theme {
+  @theme default {
+    --pdf-ink: #102042;
+    --pdf-surface: #ffffff;
+    --pdf-border: #d7e0f3;
+    --pdf-brand-soft: rgb(31 103 214 / 0.1);
+    --pdf-danger-soft: rgb(220 38 38 / 0.1);
+    --pdf-warning-soft: rgb(245 158 11 / 0.12);
+    --pdf-success-soft: rgb(34 197 94 / 0.12);
+    --pdf-info-soft: #e7f4ff;
+  }
+}
+
+@layer components {
+  .pdf-tone-brand,
+  .pdf-tone-accent,
+  .pdf-tone-warning,
+  .pdf-tone-warning-strong,
+  .pdf-tone-attention,
+  .pdf-tone-success,
+  .pdf-tone-success-strong,
+  .pdf-tone-info,
+  .pdf-tone-danger {
+    border-width: 1px;
+    border-style: solid;
+  }
+
+  .pdf-tone-brand {
+    border-color: rgb(31 103 214 / 0.3);
+    background-color: var(--pdf-brand-soft);
+    color: #1f67d6;
+  }
+
+  .pdf-tone-accent {
+    border-color: rgb(240 153 50 / 0.35);
+    background-color: rgb(240 153 50 / 0.12);
+    color: #b45b35;
+  }
+
+  .pdf-tone-warning {
+    border-color: rgb(251 191 36 / 0.4);
+    background-color: var(--pdf-warning-soft);
+    color: #92400e;
+  }
+
+  .pdf-tone-warning-strong {
+    border-color: #f3c25b;
+    background-color: #fef1c6;
+    color: #7c4a03;
+  }
+
+  .pdf-tone-attention {
+    border-color: #f0bb7a;
+    background-color: #fde8cb;
+    color: #8a4b08;
+  }
+
+  .pdf-tone-success {
+    border-color: rgb(34 197 94 / 0.32);
+    background-color: var(--pdf-success-soft);
+    color: #166534;
+  }
+
+  .pdf-tone-success-strong {
+    border-color: #278454;
+    background-color: #278454;
+    color: #f3fff8;
+  }
+
+  .pdf-tone-info {
+    border-color: #7ec0ef;
+    background-color: var(--pdf-info-soft);
+    color: #184e77;
+  }
+
+  .pdf-tone-danger {
+    border-color: rgb(220 38 38 / 0.28);
+    background-color: var(--pdf-danger-soft);
+    color: #b91c1c;
+  }
+
+  .pdf-panel-soft {
+    border-color: rgb(31 103 214 / 0.18);
+    background-color: #edf2ff;
+  }
+
+  .pdf-chip-muted {
+    border-color: var(--pdf-border);
+    background-color: var(--pdf-surface);
+    color: var(--color-muted);
+  }
+
+  .status-badge {
+    display: inline-flex;
+    align-items: center;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: var(--radius-control);
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .status-card,
+  .status-preview {
+    border-width: 1px;
+    border-style: solid;
+  }
+
+  .status-badge--missing-details,
+  .status-card--missing-details,
+  .status-preview--missing-details {
+    border-color: #d97706;
+    background-color: #fef3c7;
+    color: #92400e;
+    box-shadow: 0 0 0 1px rgba(217, 119, 6, 0.15);
+  }
+
+  .dark .status-badge--missing-details,
+  .dark .status-card--missing-details,
+  .dark .status-preview--missing-details {
+    border-color: #b45309;
+    background-color: rgba(217, 119, 6, 0.15);
+    color: #fcd34d;
+    box-shadow: none;
+  }
+
+  .status-badge--missing-estimate,
+  .status-card--missing-estimate,
+  .status-preview--missing-estimate {
+    border-color: #ca8a04;
+    background-color: #fef9c3;
+    color: #854d0e;
+    box-shadow: 0 0 0 1px rgba(202, 138, 4, 0.15);
+  }
+
+  .dark .status-badge--missing-estimate,
+  .dark .status-card--missing-estimate,
+  .dark .status-preview--missing-estimate {
+    border-color: #a16207;
+    background-color: rgba(202, 138, 4, 0.15);
+    color: #fde047;
+    box-shadow: none;
+  }
+
+  .status-badge--ready,
+  .status-card--ready,
+  .status-preview--ready {
+    border-color: #0284c7;
+    background-color: #e0f2fe;
+    color: #0369a1;
+    box-shadow: 0 0 0 1px rgba(2, 132, 199, 0.15);
+  }
+
+  .dark .status-badge--ready,
+  .dark .status-card--ready,
+  .dark .status-preview--ready {
+    border-color: #0ea5e9;
+    background-color: rgba(14, 165, 233, 0.15);
+    color: #7dd3fc;
+    box-shadow: none;
+  }
+
+  .status-badge--awaiting-modernization-protocol,
+  .status-card--awaiting-modernization-protocol,
+  .status-preview--awaiting-modernization-protocol {
+    border-color: #d97706;
+    background-color: #fff7ed;
+    color: #9a3412;
+    box-shadow: 0 0 0 1px rgba(217, 119, 6, 0.15);
+  }
+
+  .dark .status-badge--awaiting-modernization-protocol,
+  .dark .status-card--awaiting-modernization-protocol,
+  .dark .status-preview--awaiting-modernization-protocol {
+    border-color: #b45309;
+    background-color: rgba(217, 119, 6, 0.12);
+    color: #fdba74;
+    box-shadow: none;
+  }
+
+  .status-badge--complete {
+    border-color: #64748b;
+    background-color: #f1f5f9;
+    color: #334155;
+  }
+
+  .dark .status-badge--complete {
+    border-color: #475569;
+    background-color: rgba(100, 116, 139, 0.15);
+    color: #cbd5e1;
+  }
+
+  .status-badge--invoices,
+  .status-card--invoices,
+  .status-preview--invoices,
+  .status-badge--invoiced,
+  .status-card--invoiced,
+  .status-preview--invoiced {
+    border-color: #16a34a;
+    background-color: #16a34a;
+    color: #ffffff !important;
+    box-shadow: 0 1px 3px rgba(22, 163, 74, 0.3);
+  }
+
+  .status-card--invoices *,
+  .status-card--invoiced * {
+    color: inherit;
+  }
+
+  .dark .status-badge--invoices,
+  .dark .status-card--invoices,
+  .dark .status-preview--invoices,
+  .dark .status-badge--invoiced,
+  .dark .status-card--invoiced,
+  .dark .status-preview--invoiced {
+    border-color: #22c55e;
+    background-color: rgba(34, 197, 94, 0.25);
+    color: #bbf7d0 !important;
+    box-shadow: none;
+  }
+
+  .dark .status-card--invoices *,
+  .dark .status-card--invoiced * {
+    color: inherit;
+  }
+
+  .status-badge--default {
+    border-color: var(--color-border);
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+  }
+
+  .status-card--default {
+    border-color: var(--color-border);
+    background-color: var(--color-surface);
+  }
+
+  .status-preview--default {
+    border-color: rgb(215 224 243 / 0.7);
+    background-color: var(--color-surface-2);
+  }
+
+  .dark .status-preview--default {
+    border-color: rgb(37 54 93 / 0.7);
+  }
+}
+
+.pdf-export-root {
+  color: var(--pdf-ink);
+  background-color: var(--pdf-surface);
+  background-image: none !important;
+}
+
+.pdf-export-root,
+.pdf-export-root * {
+  animation: none !important;
+  transition: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  background-image: none !important;
+}
+
+.pdf-export-root .backdrop-blur {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+.pdf-export-root .blur-3xl {
+  filter: none !important;
+}
+
+.pdf-page-break-before {
+  page-break-before: always;
+}
+
+.pdf-page-break-after {
+  page-break-after: always;
+}
+
+.pdf-page-break-avoid {
+  page-break-inside: avoid;
+}
+
+.pdf-keep-together {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}

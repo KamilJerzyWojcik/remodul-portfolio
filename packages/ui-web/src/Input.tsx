@@ -1,0 +1,54 @@
+import React from 'react'
+
+export function Input({
+  label,
+  hint,
+  error,
+  testId,
+  className,
+  ...props
+}: React.InputHTMLAttributes<HTMLInputElement> & {
+  label: string
+  hint?: string
+  error?: string
+  testId?: string
+}) {
+  const describedBy: string[] = []
+  const hintId = props.id ? `${props.id}-hint` : undefined
+  const errorId = props.id ? `${props.id}-error` : undefined
+  if (hint && hintId) {
+    describedBy.push(hintId)
+  }
+  if (error && errorId) {
+    describedBy.push(errorId)
+  }
+
+  return (
+    <label className="block">
+      <div className="mb-1 text-sm font-medium text-ink">{label}</div>
+      <input
+        data-testid={testId}
+        aria-invalid={!!error}
+        aria-describedby={describedBy.length ? describedBy.join(' ') : undefined}
+        className={[
+          'ui-form-control ui-field-focus',
+          error ? 'ui-field-error' : 'border-border',
+          className,
+        ]
+          .filter(Boolean)
+          .join(' ')}
+        {...props}
+      />
+      {hint ? (
+        <div id={hintId} className="mt-1 text-xs text-muted">
+          {hint}
+        </div>
+      ) : null}
+      {error ? (
+        <div id={errorId} className="ui-text-danger mt-1 text-xs">
+          {error}
+        </div>
+      ) : null}
+    </label>
+  )
+}

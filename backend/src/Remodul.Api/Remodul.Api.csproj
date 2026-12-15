@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.13" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.4">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Remodul.Iam.Api\Remodul.Iam.Api.csproj" />
+    <ProjectReference Include="..\Remodul.Collaboration.Api\Remodul.Collaboration.Api.csproj" />
+    <ProjectReference Include="..\Remodul.Directories.Api\Remodul.Directories.Api.csproj" />
+    <ProjectReference Include="..\Remodul.Notifications.Api\Remodul.Notifications.Api.csproj" />
+    <ProjectReference Include="..\Remodul.Orders.Api\Remodul.Orders.Api.csproj" />
+    <ProjectReference Include="..\\Remodul.Iam.Application\\Remodul.Iam.Application.csproj" />
+    <ProjectReference Include="..\\Remodul.Iam.Infrastructure\\Remodul.Iam.Infrastructure.csproj" />
+    <ProjectReference Include="..\\Remodul.Collaboration.Application\\Remodul.Collaboration.Application.csproj" />
+    <ProjectReference Include="..\\Remodul.Collaboration.Infrastructure\\Remodul.Collaboration.Infrastructure.csproj" />
+    <ProjectReference Include="..\\Remodul.Directories.Application\\Remodul.Directories.Application.csproj" />
+    <ProjectReference Include="..\\Remodul.Directories.Infrastructure\\Remodul.Directories.Infrastructure.csproj" />
+    <ProjectReference Include="..\Remodul.Notifications.Application\Remodul.Notifications.Application.csproj" />
+    <ProjectReference Include="..\Remodul.Notifications.Infrastructure\Remodul.Notifications.Infrastructure.csproj" />
+    <ProjectReference Include="..\Remodul.Orders.Application\Remodul.Orders.Application.csproj" />
+    <ProjectReference Include="..\Remodul.Orders.Infrastructure\Remodul.Orders.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,31 @@
+{
+  "name": "remodul-workspace",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "pwa",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.13",
+    "@types/react-dom": "^19.2.3",
+    "jsdom": "^28.0.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "vitest": "^4.0.18"
+  },
+  "scripts": {
+    "build:web-workspaces": "npm run build --workspace @remodul/design-tokens && npm run build --workspace @remodul/ui-web",
+    "ensure:web-workspaces": "node scripts/ensure-web-workspaces-ready.mjs",
+    "watch:web-workspaces": "node scripts/watch-web-workspaces.mjs",
+    "frontend:dev": "npm run dev --workspace frontend",
+    "frontend:lint": "npm run lint --workspace frontend",
+    "frontend:test": "npm run test --workspace frontend",
+    "frontend:build": "npm run build --workspace frontend",
+    "pwa:dev": "npm run dev --workspace pwa",
+    "pwa:test": "npm run test --workspace pwa",
+    "pwa:build": "npm run build --workspace pwa",
+    "check:manual-browser-preflight": "node scripts/check-manual-browser-preflight-contract.mjs"
+  }
+}
