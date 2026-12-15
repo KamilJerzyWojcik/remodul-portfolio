@@ -72,6 +72,8 @@ For a new local database, set the three variables below in your shell before sta
 
 For PDF generation, install the Playwright browser with [the setup script](scripts/backend-playwright-install.ps1). For unit tests, use `npm run frontend:test` and `npm run pwa:test`. The browser acceptance scenarios illustrate expected behavior and need their own test environment.
 
+For Vitest on Node.js 26, set `NODE_OPTIONS=--no-experimental-webstorage` in the test shell so jsdom provides the browser storage APIs. In PowerShell use `$env:NODE_OPTIONS = "--no-experimental-webstorage"`.
+
 ## License
 
 Original code is available under the [MIT License](LICENSE). Bundled [Lato fonts](backend/src/Remodul.Orders.Infrastructure/Pdf/Assets/Fonts/lato/LICENSE) and other third-party components keep their own licenses.

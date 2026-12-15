@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { addDays } from './coordinatorPlannerDate'
 import { useCoordinatorPlannerPage } from './useCoordinatorPlannerPage'
@@ -175,27 +176,17 @@ function makeCoordinatorTimeline(overrides?: Partial<OrdersV2CoordinatorTimeline
   }
 }
 
-function UseCoordinatorPlannerPageHarness({  todayOverrideIso = '2026-03-09',
-  listOrderV2CoordinatorBoard = vi.fn<CoordinatorPlannerPageArgs['listOrderV2CoordinatorBoard']>().mockResolvedValue([]),
-  listWorkers = vi.fn<CoordinatorPlannerPageArgs['listWorkers']>().mockResolvedValue([]),
-  getOrderV2 = vi.fn<CoordinatorPlannerPageArgs['getOrderV2']>().mockResolvedValue(makeOrderState()),
-  getOrderV2CoordinatorTimeline = vi.fn<CoordinatorPlannerPageArgs['getOrderV2CoordinatorTimeline']>().mockResolvedValue(makeCoordinatorTimeline()),
-  createRealtimeConnection = makeFakeRealtime().create,
-}: {  todayOverrideIso?: string
-  listOrderV2CoordinatorBoard?: CoordinatorPlannerPageArgs['listOrderV2CoordinatorBoard']
-  listWorkers?: CoordinatorPlannerPageArgs['listWorkers']
-  getOrderV2?: CoordinatorPlannerPageArgs['getOrderV2']
-  getOrderV2CoordinatorTimeline?: CoordinatorPlannerPageArgs['getOrderV2CoordinatorTimeline']
-  createRealtimeConnection?: CoordinatorPlannerPageArgs['createRealtimeConnection']
-}) {
-  const state = useCoordinatorPlannerPage({
-    todayOverrideIso,
-    listOrderV2CoordinatorBoard,
-    listWorkers,
-    getOrderV2,
-    getOrderV2CoordinatorTimeline,
-    createRealtimeConnection,
-  })
+function UseCoordinatorPlannerPageHarness(props: Partial<CoordinatorPlannerPageArgs>) {
+  // Stable per-mount collaborators keep state updates from re-triggering the loading effects.
+  const [defaults] = useState(() => ({
+    todayOverrideIso: '2026-03-09',
+    listOrderV2CoordinatorBoard: vi.fn<CoordinatorPlannerPageArgs['listOrderV2CoordinatorBoard']>().mockResolvedValue([]),
+    listWorkers: vi.fn<CoordinatorPlannerPageArgs['listWorkers']>().mockResolvedValue([]),
+    getOrderV2: vi.fn<CoordinatorPlannerPageArgs['getOrderV2']>().mockResolvedValue(makeOrderState()),
+    getOrderV2CoordinatorTimeline: vi.fn<CoordinatorPlannerPageArgs['getOrderV2CoordinatorTimeline']>().mockResolvedValue(makeCoordinatorTimeline()),
+    createRealtimeConnection: makeFakeRealtime().create,
+  }))
+  const state = useCoordinatorPlannerPage({ ...defaults, ...props })
 
   return (
     <div>
